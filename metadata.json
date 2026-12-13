@@ -1,0 +1,8 @@
+{
+  "name": "Ruckus Burguer & Churrasco",
+  "description": "Hamburgueria artesanal e churrasco em Alfenas-MG. Confira o cardápio digital, faça seu pedido pelo WhatsApp para delivery ou retirada e conheça nossas duas unidades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
